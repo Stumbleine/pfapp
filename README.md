@@ -1,16 +1,30 @@
-# React + Vite
+# Pixel Perfect Demo - React Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una demostración de habilidades de desarrollo frontend, enfocada en la implementación precisa de diseños (pixel perfect) y atención al detalle.
 
-Currently, two official plugins are available:
+## Tecnologías Utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **React 18** + TypeScript
+- **Vite** como build tool
+- **Bootstrap 5** como framework CSS
+- **SCSS** para estilos personalizados
+- **Figma** para la implementación del diseño
 
-## React Compiler
+## Contexto del Proyecto
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este desarrollo fue creado específicamente para demostrar capacidades de maquetación y precisión visual. Se utilizó un diseño existente de la comunidad Figma para optimizar tiempos, implementándolo desde cero con las tecnologías mencionadas.
 
-## Expanding the ESLint configuration
+## Diseño Original
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Enlace al Figma:** [[INSERTAR_ENLACE_FIGMA_AQUÍ]](https://www.figma.com/design/nEALf3bVqZwvJZJa7tC078/TestingPF?node-id=0-1&t=SlBC9e1a5WbsbsUt-1)
+  
+## Notas de Desarrollo
+El proyecto fue desarrollado en un plazo de 8 horas
+
+Se priorizó la fidelidad visual sobre funcionalidades complejas
+
+Bootstrap se utilizó como base, complementado con SCSS para ajustes precisos
+
+---
+Este proyecto fue desarrollado como demostración técnica y no tiene fines comerciales. Todos los derechos del diseño original pertenecen a su respectivo creador.
+
